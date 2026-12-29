@@ -1242,7 +1242,7 @@ fn sarif_report(loaded: &Loaded, results: &[Value], out: &Path) -> Value {
                 "driver": {
                     "name": "nsh-chaos",
                     "version": env!("CARGO_PKG_VERSION"),
-                    "informationUri": "https://github.com/JetSquirrel/nsh-chaos",
+                    "informationUri": "https://github.com/NativeShellCloud/nsh-chaos",
                     "rules": rules
                 }
             },

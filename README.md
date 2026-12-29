@@ -179,7 +179,7 @@ reorder `?q=ns` and `?q=nsh`.
 ## As a library, in your own tests
 
 ```sh
-nsh add --path ../nsh-chaos     # or github:JetSquirrel/nsh-chaos
+nsh add --path ../nsh-chaos     # or github:NativeShellCloud/nsh-chaos
 ```
 
 ```ts

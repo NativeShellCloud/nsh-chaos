@@ -1,5 +1,5 @@
-# Publishes the website, kept in JetSquirrel/nsh-chaos-site, at https://jetsquirrel.github.io/nsh-chaos/.
-# After changing the site, run: gh workflow run pages.yml -R JetSquirrel/nsh-chaos
+# Publishes the website, kept in NativeShellCloud/nsh-chaos-site, at https://nativeshellcloud.github.io/nsh-chaos/.
+# After changing the site, run: gh workflow run pages.yml -R NativeShellCloud/nsh-chaos
 name: Pages
 
 on:
@@ -26,7 +26,7 @@ jobs:
     steps:
       - uses: actions/checkout@v5
         with:
-          repository: JetSquirrel/nsh-chaos-site
+          repository: NativeShellCloud/nsh-chaos-site
           path: site
       - run: rm -rf site/.git site/README.md
       - uses: actions/configure-pages@v6

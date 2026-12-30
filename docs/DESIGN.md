@@ -197,7 +197,7 @@ reproducibility re-run plus minimization take 10–40 extra runs (`shrink.maxRun
   dependency-isolation oracle, Resiliency Score reporting, `replay --target <platform> --screenshot`,
   fine-grained shrinking (ddmin + duration binary search + fault-window narrowing + step shifting),
   coverage-guided scenario mutation (`--guided`, `runGuided`), and SARIF 2.1.0 output (`--sarif`).
-- **Done since 0.2**: NSH 0.11 required; WebSocket chaos (`nsh-chaos/ws`), telemetry oracles, `storage-corrupt`;
+- **Done in 0.3**: NSH 0.12 required; WebSocket chaos (`nsh-chaos/ws`), telemetry oracles, `storage-corrupt`;
   `nsh-chaos blackbox`, connection faults against a built app, with its state saved and put
   back around every seed and its screen judged through the macOS Accessibility API; a seed with no result fails the
   run (`no-result`).

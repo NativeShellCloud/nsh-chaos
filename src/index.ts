@@ -28,7 +28,7 @@ export { checkTelemetry, parseTelemetryPayload, type ParsedTelemetry, type Telem
 export { hash32, rng } from "./rng";
 export { ms } from "./util";
 
-export const VERSION = "0.2.0";
+export const VERSION = "0.3.0";
 
 export interface ChaosRun {
   /** How many seeds (counting up from `seed`), or the seeds themselves (20). */

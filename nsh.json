@@ -1,6 +1,6 @@
 {
   "name": "nsh-chaos",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "nsh": "^0.12.0",
   "exports": {
     "nsh-chaos": "src/index.ts",
